@@ -1,7 +1,9 @@
 import './bootstrap';
 
-import Alpine from 'alpinejs';
+// Importar Bootstrap JS (incluye Popper)
+import * as bootstrap from 'bootstrap';
+window.bootstrap = bootstrap;
 
-window.Alpine = Alpine;
-
-Alpine.start();
+// Importar SweetAlert2 globalmente
+import Swal from 'sweetalert2';
+window.Swal = Swal;
